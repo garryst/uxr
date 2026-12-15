@@ -9,14 +9,14 @@ focus: Qualitative UX Research & Mixed Methods
 based: Salt Lake City, UT
 open_to: Mid and Senior Roles
 skills:
-  - In-depth interviews
-  - Usability testing
+  - In-depth Interviews
+  - Usability Testing
   - Participatory Design
-  - Diary studies
-  - Competitive analysis
+  - Diary Studies
+  - Competitive Analysis
   - Focus Groups
-  - Synthesis and storytelling
-  - Quantitative analysis
+  - Synthesis and Storytelling
+  - Quantitative Analysis
   - Questionnaire & Survey Development
 tools:
   - Dovetail
