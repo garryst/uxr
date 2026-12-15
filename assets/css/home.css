@@ -209,3 +209,31 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
   mix-blend-mode: normal;
   filter: brightness(0);
 }
+
+/* Separate research methods and tools */
+.skills-areas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.skills-area h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.skills-area h3 svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+  color: var(--teal);
+}
+
+/* Stack the areas on smaller screens */
+@media (max-width: 42rem) {
+  .skills-areas {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
