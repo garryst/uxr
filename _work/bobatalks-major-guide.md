@@ -2,7 +2,7 @@
 title: Helping students explore majors and careers with the BobaTalks Major Guide
 summary: Research with students helped reframe a major-selection quiz as a tool for exploring interests, while usability testing informed changes to the experience.
 year: 2022
-role: Sole UX researcher
+role: UX Researcher
 methods: Screener survey, User interviews, Competitive analysis, Usability testing, Affinity mapping
 team: Product managers, designers and developers
 order: 1
