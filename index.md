@@ -14,9 +14,18 @@ skills:
   - Participatory Design
   - Diary studies
   - Competitive analysis
+  - Focus Groups
   - Synthesis and storytelling
   - Quantitative analysis
-  - Questionnaire & Survey Development 
+  - Questionnaire & Survey Development
+tools:
+  - Dovetail
+  - Figma
+  - Qualtrics XM
+  - Snowflake
+  - Datadog
+  - ChatGPT
+  - Claude
 contact_heading: Always open to connecting, exchanging ideas, and learning something new.
 contact_text: Interested in my work or have an opportunity in mind? I'd love to hear from you!
 ---
