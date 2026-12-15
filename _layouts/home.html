@@ -177,3 +177,28 @@ layout: default
     </div>
   </div>
 </section>
+
+<section id="contact" class="home-section contact-section">
+  <div class="wrap">
+    <div class="contact-panel">
+      <h2>Get in touch<span class="accent">.</span></h2>
+      <p>{{ page.contact_text }}</p>
+
+      <div class="contact-actions">
+        <a href="mailto:{{ site.email }}">
+          Send an email <span aria-hidden="true">↗</span>
+        </a>
+
+        <a href="{{ site.linkedin }}">
+          Connect on LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+
+        {% if site.resume %}
+          <a href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">
+            View resume <span aria-hidden="true">↗</span>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
