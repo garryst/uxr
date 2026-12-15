@@ -2,7 +2,7 @@
 title: Using playtesting to shape a stealth puzzle-platformer
 summary: Iterative playtests and surveys helped the Whisker Witchery team understand what engaged players and reconsider the balance between stealth, enemies, platforming, and world design.
 year: 2022–2023
-role: UX researcher
+role: UX Researcher
 methods: Moderated and unmoderated playtests, Surveys, Player feedback
 team: 27 students across design, engineering, production, research, and art
 timeline: August 2022 – May 2023
