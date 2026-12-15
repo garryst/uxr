@@ -2,7 +2,7 @@
 title: Helping customers navigate a new cybersecurity service request experience
 summary: Research with five Hexeon users revealed uncertainty about requesting cybersecurity services, informing recommendations for clearer steps, terminology, and support.
 year: 2024
-role: UX research intern
+role: UX Research Intern
 methods: Moderated usability testing, User interviews, Qualitative analysis
 timeline: 2024
 team: UX researcher and senior designer
