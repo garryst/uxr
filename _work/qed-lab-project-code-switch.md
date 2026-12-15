@@ -2,7 +2,7 @@
 title: Evaluating a game designed to help hiring staff explore implicit bias
 summary: Research on an existing game helped the QED Lab identify gaps between its intended learning goals and the player experience, informing a decision to redesign it.
 year: 2022–2023
-role: Research assistant
+role: Qualitative Research Assistant
 methods: Game review, Playtest analysis, Affinity mapping, Survey development
 timeline: January 2022 – May 2023
 team: Two professors and lab coordinators, and one research assistant
